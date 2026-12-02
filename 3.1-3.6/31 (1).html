@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lašu medības</title>
+<title>Lašu medības: ceļš uz uzvaru</title>
 <style>
 /* Pamata izkārtojums — šīs rindas nemaini */
 body { font-family: Arial, sans-serif; max-width: 680px; margin: 24px auto; padding: 16px; line-height: 1.6; background-color: #f8fafc; color: #1e293b; }
@@ -16,17 +16,17 @@ img { max-width: 100%; height: auto; }
 </style>
 </head>
 <body>
-<h1 id="nosaukums">Lašu medības</h1>
-<p id="apraksts">Spēles mērķa apraksts.</p>
+<h1 id="nosaukums">Lašu medības: ceļš uz uzvaru</h1>
+<p id="apraksts">Noķer lašus, krāj punktus un saudzē dzīvības, lai sasniegtu 50 punktu mērķi.</p>
 <div class="panelis">
   <p id="punkti">Punkti: 0</p>
   <p id="dzivibas">Dzīvības: 0</p>
-  <p id="merkis">Mērķis: nav aprēķināts</p>
+  <p id="merkis">Līdz lašu medību uzvarai vēl: nav aprēķināts</p>
 </div>
 <script>
 // === 1. UZDEVUMS — MAINI ŠEIT: spēles sākuma dati ===
-const nosaukums = "Lašu medības";
-const apraksts = "Savāc pēc iespējas vairāk lašu un sasniedz 50 punktu mērķi.";
+const nosaukums = "Lašu medības: ceļš uz uzvaru";
+const apraksts = "Noķer lašus, krāj punktus un saudzē dzīvības, lai sasniegtu 50 punktu mērķi.";
 let punkti = 20;
 let dzivibas = 3;
 const merkaPunkti = 50;
@@ -41,7 +41,7 @@ document.getElementById("nosaukums").textContent = nosaukums;
 document.getElementById("apraksts").textContent = apraksts;
 document.getElementById("punkti").textContent = "Punkti: " + punkti;
 document.getElementById("dzivibas").textContent = "Dzīvības: " + dzivibas;
-document.getElementById("merkis").textContent = "Līdz uzvarai vēl: " + lidzMerkim + " punkti";
+document.getElementById("merkis").textContent = "Līdz lašu medību uzvarai vēl: " + lidzMerkim + " punkti";
 </script>
 </body>
 </html>

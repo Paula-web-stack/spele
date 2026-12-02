@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Zvaigžņu medības</title>
+<title>Lašu medības: nākamais līmenis</title>
 <style>
 /* Pamata izkārtojums — šīs rindas nemaini */
 body { font-family: Arial, sans-serif; max-width: 680px; margin: 24px auto; padding: 16px; line-height: 1.6; background-color: #f8fafc; color: #1e293b; }
@@ -18,13 +18,13 @@ img { max-width: 100%; height: auto; }
 </style>
 </head>
 <body>
-<h1>Zvaigžņu medības</h1>
-<p id="noteikumi">Lai uzvarētu, savāc vismaz 20 punktus.</p>
+<h1>Lašu medības: nākamais līmenis</h1>
+<p id="noteikumi">Sasniedz vismaz 20 punktus, lai pārietu nākamajā lašu medību līmenī.</p>
 <div class="panelis">
-  <label for="skaits">Tavi punkti</label>
+  <label for="skaits">Tavi lašu medību punkti</label>
   <input id="skaits" type="number" value="0">
-  <button onclick="parbaudit()">Pārbaudīt</button>
-  <p id="atbilde">Ievadi punktus un nospied pogu.</p>
+  <button onclick="parbaudit()">Pārbaudīt līmeni</button>
+  <p id="atbilde">Ievadi punktus un pārbaudi, vai esi gatavs nākamajam līmenim.</p>
 </div>
 <script>
 function parbaudit() {
@@ -34,12 +34,12 @@ function parbaudit() {
 
   // === 2. un 3. UZDEVUMS — MAINI ŠEIT: punktu pārbaude ar if / else if / else ===
   if (punkti < 0) {
-    zina = "Kļūda: punktu skaits nevar būt negatīvs!";
+    zina = "Kļūda: lašu medību punkti nevar būt negatīvi!";
   } else if (punkti >= 20) {
-    zina = "Uzvara! Tu sasniedzi 20 punktus!";
+    zina = "Lieliski! Nākamais lašu medību līmenis sasniegts!";
   } else {
     const lidzUzvarai = 20 - punkti;
-    zina = "Turpini spēli! Līdz uzvarai vēl " + lidzUzvarai + (lidzUzvarai === 1 ? " punkts." : " punkti.");
+    zina = "Turpini ķert lašus! Līdz nākamajam līmenim vēl " + lidzUzvarai + (lidzUzvarai === 1 ? " punkts." : " punkti.");
   }
 
   // === GATAVĀ DAĻA — parāda izvēlēto ziņu lapā (nemaini) ===

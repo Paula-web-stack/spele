@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Zvaigžņu punktu aprēķins</title>
+<title>Lašu medības: punktu aprēķins</title>
 <style>
 /* Pamata izkārtojums — šīs rindas nemaini */
 body { font-family: Arial, sans-serif; max-width: 680px; margin: 24px auto; padding: 16px; line-height: 1.6; background-color: #f8fafc; color: #1e293b; }
@@ -18,17 +18,17 @@ img { max-width: 100%; height: auto; }
 </style>
 </head>
 <body>
-<h1>Zvaigžņu punktu aprēķins</h1>
-<p id="noteikumi">Katra zvaigzne dod 10 punktus, un spēlētājs saņem arī 5 sākuma punktus.</p>
+<h1>Lašu medības: punktu aprēķins</h1>
+<p id="noteikumi">Par katru noķerto lasi saņem 10 punktus un sākumā 5 bonusa punktus.</p>
 <div class="panelis">
   <label for="vards">Spēlētāja vārds</label>
   <input id="vards" value="Lote">
 
-  <label for="skaits">Savākto zvaigžņu skaits</label>
+  <label for="skaits">Noķerto lašu skaits</label>
   <input id="skaits" type="number" min="0" value="2">
 
-  <button onclick="paradit()">Aprēķināt punktus</button>
-  <p id="atbilde">Nospied pogu, lai redzētu rezultātu.</p>
+  <button onclick="paradit()">Aprēķināt lomu punktus</button>
+  <p id="atbilde">Aprēķini punktus par savu lašu lomu.</p>
 </div>
 <script>
 // Funkcija izpildās katru reizi, kad spēlētājs nospiež pogu.

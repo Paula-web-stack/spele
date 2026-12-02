@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lašu medības: piekrastes meklējumi</title>
+<style>
+/* Pamata izkārtojums — šīs rindas nemaini */
+body { font-family: Arial, sans-serif; max-width: 680px; margin: 24px auto; padding: 16px; line-height: 1.6; background-color: #f8fafc; color: #1e293b; }
+.panelis { background-color: #ffffff; border: 2px solid #cbd5e1; border-radius: 12px; padding: 18px; margin: 16px 0; }
+.panelis p { margin: 8px 0; font-size: 18px; }
+#pogas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+button { font: inherit; padding: 10px 14px; cursor: pointer; background-color: #245b91; color: #ffffff; border: 0; border-radius: 8px; }
+#atbilde { font-weight: bold; }
+img { max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<h1>Lašu medības: piekrastes meklējumi</h1>
+<p id="noteikumi">Izpēti piecas vietas, meklē lašus un krāj punktus, lai atvērtu nākamo līmeni.</p>
+<div class="panelis">
+  <p id="atbilde">Izvēlies vietu un sāc lašu meklējumus!</p>
+  <p id="gajieni">Gājieni: 0</p>
+  <p id="vietu-skaits"></p>
+  <div id="pogas"></div>
+  <button onclick="saktNoJauna()">Sākt no jauna</button>
+</div>
+<script>
+const vietas = ["Lašu upe", "Priedes krasts", "Vecais tilts", "Meža piestātne", "Miglainais līcis"];
+let gajieni = 0;
+
+document.getElementById("vietu-skaits").textContent = "Pieejamās vietas: " + vietas.length;
+
+function izveleties(vieta) {
+  document.getElementById("atbilde").textContent = "Tu pārmeklēji vietu: " + vieta + ". Turpini meklēt lašus!";
+  gajieni = gajieni + 1;
+  document.getElementById("gajieni").textContent = "Gājieni: " + gajieni;
+}
+
+function saktNoJauna() {
+  gajieni = 0;
+  document.getElementById("gajieni").textContent = "Gājieni: 0";
+  document.getElementById("atbilde").textContent = "Izvēlies vietu un sāc lašu meklējumus!";
+}
+
+for (let i = 0; i < vietas.length; i++) {
+  const poga = document.createElement("button");
+  poga.textContent = vietas[i];
+  poga.addEventListener("click", () => izveleties(vietas[i]));
+  document.getElementById("pogas").appendChild(poga);
+}
+</script>
+</body>
+</html>
